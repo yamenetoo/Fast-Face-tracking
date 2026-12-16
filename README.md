@@ -20,6 +20,14 @@ The package turns the original *Fast-Face-tracking* pipeline into an installable
 
 ---
 
+## Explore the reproducible simulation
+
+Start with the synthetic-video experiment rather than private footage. The repository includes [simulation figures](results/figures/), [benchmark tables](results/benchmark/) and [calibration results](results/calibration/). These are recorded research outputs, not guarantees of accuracy on new videos.
+
+![Simulation model comparison](results/figures/model_comparison.png)
+
+Use only footage you are authorized to process; obtain appropriate consent and avoid consequential decisions based solely on model predictions.
+
 ## Contents
 
 1. [Install](#1-install)

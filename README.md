@@ -252,3 +252,9 @@ The tests cover box geometry and NMS, the five classifiers on a toy task, model 
 ## Author
 
 Mohamad Yamen Al-Mohamad, Department of Statistics, University of Tabriz. MIT licence.
+
+## Related research
+
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Statistical methods for analyzing trained neural networks.
+
+If these tools are useful in your work, consider starring the relevant repository and sharing reproducible feedback.
